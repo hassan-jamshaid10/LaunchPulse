@@ -5,8 +5,9 @@ import Footer from '../components/footer'
 
 export default function Home() {
   return (
-   <>
-   <Header/>
-   </>
-  )
+    <></>
+  //  <section className='flex flex-col items-center justify-center text-white text-center py-20 px-4 bg-black relative overflow-hidden'>
+  //   <div className='max-w-3xl z-10'
+  //  </section>
+ )
 }
