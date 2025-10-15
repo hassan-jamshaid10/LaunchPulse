@@ -34,8 +34,8 @@
 
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/Header";
-import Footer from "@/components/footer";
+import Header from "@/components/LaunchPulseNav";
+import Footer from "@/components/LaunchPulseFooter";
 import LaunchPulseLoginNav from "@/components/LaunchPulseLoginNav";
 
 const geistSans = Geist({
@@ -65,9 +65,9 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen bg-black text-white`}
       >
-        <LaunchPulseLoginNav/>
+        
         <main className="flex-grow">{children}</main>
-        <Footer />
+        
       </body>
     </html>
   );

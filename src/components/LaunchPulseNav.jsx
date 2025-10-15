@@ -91,7 +91,6 @@ export default function LaunchPulseNav() {
               <User className="w-5 h-5 text-gray-700" />
             </button>
 
-            {/* Mobile Menu Toggle */}
             <button
               className="lg:hidden p-2 hover:bg-gray-100 rounded-lg transition-colors"
               onClick={() => setIsMenuOpen(!isMenuOpen)}

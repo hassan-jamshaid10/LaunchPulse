@@ -15,7 +15,7 @@ import {
   BarChart3,
   Lightbulb
 } from 'lucide-react';
-// kk
+// kk for debug 
 export default function Login() {
   const [showPassword, setShowPassword] = useState(false);
   const [email, setEmail] = useState('');
